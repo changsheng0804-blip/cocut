@@ -26,3 +26,10 @@ cocheck 监视 doc.json，每次改动自动体检，把可疑处开成「复核
 - 拍点时长改了，后面的时间会自动顺延；如有 `target`，注意总长。
 - 画面里不要出现生成模型的伪文字；需要的字由小字/字幕层负责。
 - 你听不到声音或看不到视频时，不要对声音/动态下结论，交给能听/能看的参与者。
+
+
+## 在 relay-V3 门上的接入（2026-11-26）
+
+- 本仓是门上抽屉 `cocut`，唯一入口：https://relay.changsheng.de5.net/p/cocut/ （RPC 形如 POST /p/cocut/rpc/<命名空间>，工牌通用）。
+- 只读拉取（复印机）：`git clone https://<工牌名>:<口令>@relay.changsheng.de5.net/p/cocut/git`
+- 本仓是**本地优先**模式：主人与本地智能体可直接在 Mac 克隆 `~/cocut` 修改并推 GitHub，门上池子只作需求与问题登记簿——细则见 `docs/LOCAL_FIRST.md`。
